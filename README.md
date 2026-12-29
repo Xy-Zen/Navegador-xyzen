@@ -16,15 +16,15 @@ En [Releases](../../releases/latest) está la última versión:
 | --- | --- |
 | Windows | `XYZEN-Instalador-Windows-….exe` |
 | Linux | `XYZEN-Linux-….AppImage` |
-| Android 10 o más | `XYZEN-Android-….apk` |
+| Android 10 o más | [`XYZEN-Android-….apk`](android), en la carpeta `android` |
 
 **Windows:** el instalador no está firmado, así que puede salir un aviso azul de SmartScreen. Pulsa «Más información» y «Ejecutar de todas formas» solo si lo has bajado de aquí.
 
 **Linux:** dale permiso con `chmod +x` y ábrelo.
 
-**Android:** al abrir el `.apk` te pedirá permiso para instalarlo.
+**Android:** entra en la carpeta [`android`](android), baja el `.apk` y ábrelo. Te pedirá permiso para instalarlo.
 
-En Windows y Linux, XYZEN busca aquí las versiones nuevas y se actualiza solo. En Android, baja el `.apk` nuevo e instálalo encima.
+XYZEN busca aquí las versiones nuevas y se actualiza solo, también en Android.
 
 ---
 
